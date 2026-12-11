@@ -277,8 +277,8 @@ public class ChessBoardBuilder {
         ChessPiece.PieceType pawnPromotionPiece = null;
 
         if (chessPiece.getPieceType() == ChessPiece.PieceType.PAWN) {
-            if ((playerColor == ChessGame.TeamColor.WHITE && chessBoardEndPosition.getRow() == 7) ||
-                    (playerColor == ChessGame.TeamColor.BLACK && chessBoardEndPosition.getRow() == 2)) {
+            if ((playerColor == ChessGame.TeamColor.WHITE && chessBoardEndPosition.getRow() == 8) ||
+                    (playerColor == ChessGame.TeamColor.BLACK && chessBoardEndPosition.getRow() == 1)) {
                 Scanner scanner = new Scanner(System.in);
                 while (pawnPromotionPiece == null) {
                     System.out.print("Pawn Promotion: Select Q(Queen), B(Bishop), R(Rook), K(Knight)");
